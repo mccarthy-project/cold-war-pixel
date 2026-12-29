@@ -1,10 +1,6 @@
 # Cold War Pixel
 
-Turn anyone into a pixel art character from a Japanese Cold War strategy game.
-
-| Grace Hopper | Yuri Gagarin | Teresa Teng |
-| :---: | :---: | :---: |
-| ![Grace Hopper](assets/examples/grace-hopper.png) | ![Yuri Gagarin](assets/examples/yuri-gagarin.png) | ![Teresa Teng](assets/examples/teresa-teng.png) |
+**Turn anything into Cold War pixel art.**
 
 ## Installation
 
@@ -12,15 +8,23 @@ Turn anyone into a pixel art character from a Japanese Cold War strategy game.
 npx skills add mccarthy-project/cold-war-pixel
 ```
 
+Alternatively, give [SKILL.md](SKILL.md) to an AI assistant that can generate images.
+
 ## Try it
 
-Give [SKILL.md](SKILL.md) to an AI assistant with image generation. Send a name, upload a photo, or describe a character.
+Send a name, upload a photo, or describe anything. Try `Vending machine` or `A radio operator in West Berlin, 1989`.
 
-> A radio operator in West Berlin, 1989, with round glasses and a crooked smile.
+The default style is 8-bit Famicom. Ask for 16-bit Super Famicom if you prefer.
 
-Defaults to 8-bit Famicom style. Ask for 16-bit Super Famicom style or a custom background color. Grid sizes guide the look. Output resolution depends on the model.
+## Examples
 
-## From photos
+### From names
+
+| Grace Hopper | Yuri Gagarin | Teresa Teng |
+| :---: | :---: | :---: |
+| ![Grace Hopper](assets/examples/grace-hopper.png) | ![Yuri Gagarin](assets/examples/yuri-gagarin.png) | ![Teresa Teng](assets/examples/teresa-teng.png) |
+
+### From photos
 
 | [Istanbul](https://unsplash.com/photos/TkVHbJ25H3w) | [Vietnam](https://unsplash.com/photos/P-NKvMEzA2A) | [Mexico City](https://unsplash.com/photos/xppGoNmgF9Q) |
 | :---: | :---: | :---: |
@@ -30,7 +34,7 @@ Defaults to 8-bit Famicom style. Ask for 16-bit Super Famicom style or a custom 
 
 ## How it started
 
-We wanted John McCarthy and Joseph McCarthy to look like characters from the same game on the [McCarthy Project](https://github.com/mccarthy-project) homepage. Once we had the two portraits, we wanted to see who else we could cast.
+We wanted John McCarthy and Joseph McCarthy to look like characters from the same game on the [McCarthy Project](https://github.com/mccarthy-project) homepage. Then we wondered what else belonged in that world.
 
 <p align="center">
   <img src="assets/examples/john-mccarthy.png" width="128" alt="John McCarthy">
