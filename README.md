@@ -6,6 +6,12 @@ Turn anyone into a pixel art character from a Japanese Cold War strategy game.
 | :---: | :---: | :---: |
 | ![Grace Hopper](assets/examples/grace-hopper.png) | ![Yuri Gagarin](assets/examples/yuri-gagarin.png) | ![Teresa Teng](assets/examples/teresa-teng.png) |
 
+## Installation
+
+```bash
+npx skills add mccarthy-project/cold-war-pixel
+```
+
 ## Try it
 
 Give [SKILL.md](SKILL.md) to an AI assistant with image generation. Send a name, upload a photo, or describe a character.
